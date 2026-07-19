@@ -61,6 +61,51 @@ claim that no app has ever existed.
 | [GovTrack](https://www.govtrack.us/) | Federal legislation, members, votes, statistics | Yes | No verified app | No verified app | Owner-operated and says it receives no outside organizational funding. Federal-only and includes analytical choices, but no partisan capture evidence found. |
 | [OpenSecrets](https://www.opensecrets.org/) | Campaign finance, lobbying, donors, revolving door | Yes | No verified app | No verified app | Nonpartisan accountability organization and an important specialized source. No capture evidence found in this review; funding and categorization methodology still require normal source scrutiny. |
 
+## Audience and traction estimates
+
+The competitor count overstates the number of scaled consumer products. The
+market appears to contain a few substantial destinations, several specialist or
+institutionally distributed tools, and a long tail of small, legacy, or very
+new projects.
+
+The figures below are directional rather than audited analytics. Third-party
+services can disagree by 2× or more, especially for small sites. A “monthly
+visit” is a session rather than a distinct person, so one person may produce
+multiple visits. Official user figures may instead represent annual,
+cumulative, partner-distributed, or otherwise differently defined reach.
+Election products also experience extreme election-cycle seasonality. See
+[Similarweb's definition of monthly visits](https://support.similarweb.com/hc/en-us/articles/115000501465-Monthly-Visits).
+
+| Product | Best available usage signal | Confidence | Interpretation |
+|---|---:|:---:|---|
+| [Ballotpedia](https://hypestat.com/info/ballotpedia.org) | Approximately **8–9M monthly visits** | Medium | The largest general destination in this set. Its enormous search footprint compensates for an institutional interface. |
+| [VOTE411](https://www.lwv.org/2024-election-impact) | **9.19M users in 2024**; approximately **180–220K monthly visits** in an off-season third-party snapshot | High for annual; medium for monthly | A major election-season product whose local League network creates distribution that raw off-season traffic obscures. |
+| [OpenSecrets](https://hypestat.com/info/opensecrets.org) | Approximately **700K–1.4M monthly visits** | Medium | A meaningful specialist audience built around a strong standalone utility: following political money. |
+| [Political Compass](https://hypestat.com/info/politicalcompass.org) | Approximately **1.1M monthly visits** | Medium | Not a complete voter guide, but an important comparator: an old interface can remain popular when the interaction is distinctive and shareable. |
+| [Vote Smart](https://hypestat.com/info/votesmart.org) | Approximately **150K monthly visits** on the root domain; potentially much higher including its JustFacts subdomain | Low | Clearly receives nontrivial research and search use, but split-domain measurement makes the total unreliable. |
+| [iSideWith](https://www.similarsites.com/site/isidewith.com) | Approximately **247K monthly visits**; [claims **59.2M cumulative voters**](https://www.isidewith.com/candidate-login/) | Medium for monthly; low for cumulative comparability | A recognized consumer matching product. The cumulative claim is not equivalent to monthly active users. |
+| [BallotReady](https://techlist.ai/ballotready.org) | Approximately **63K direct monthly visits**; [says it helps tens of millions annually](https://www.ballotready.org/about) | Low | Its APIs, white-label products, and organizational partners mean direct traffic materially understates its business footprint. The annual claim is not directly comparable with site visits. |
+| [ActiVote](https://www.activote.net/activote-turns-7/) | **44,421 voters** used it to plan ballots in 2025; [100K+ Android installs](https://play.google.com/store/apps/details?id=net.activote.app) | High | A legitimate app-native niche product, but much smaller than the largest web destinations. Install count is cumulative, not active use. |
+| [Vote-USA](https://vote-usa.org/aboutus.aspx) | Nearly **3M voters across the 2016 and 2018 elections** | Medium for the historical claim | Demonstrates historical demand but provides no credible current audience measurement. |
+| GovTrack | No sufficiently reliable current public estimate found | — | Likely meaningful specialist and search traffic, but its consumer scale cannot be responsibly quantified from the reviewed evidence. |
+| LittleSis | No reliable public audience figure found | — | A valuable professional and activist research database rather than an obvious mass-market destination. |
+| WeVote | No reliable product-audience figure found | — | An active volunteer organization with web and mobile products, but little public evidence of consumer scale. |
+| Smarter.Vote | Too new to measure meaningfully | — | An AI-native entrant, currently closer to an early product than an incumbent. |
+| POLIRATR | Only a handful of App Store ratings at the time of review | Low | Effectively pre-traction based on publicly visible signals. |
+
+These figures show why interface quality alone is not a moat. The products with
+the clearest traction own at least one acquisition or retention mechanism:
+Ballotpedia owns search coverage, VOTE411 has institutional distribution,
+Political Compass has a viral interaction, and OpenSecrets owns a valuable
+question. Digpan needs comparable product gravity in addition to taste.
+
+A stronger opening than another generic voter guide is a beautiful,
+adversarial, receipts-first profile engine: search a powerful person, inspect a
+sourced case file, follow changes, and share individual findings. Ballot and
+alignment features can then supply election utility without defining the whole
+product. The editorial posture can be sharp while the evidentiary standards
+remain conservative: **edgy presentation, boringly rigorous evidence**.
+
 ## Competitor notes
 
 ### BallotReady
@@ -296,4 +341,3 @@ A deeper diligence pass should:
 4. Audit match results using ideologically mirrored test accounts.
 5. Interview local election officials and down-ballot candidates about error and
    correction workflows.
-
